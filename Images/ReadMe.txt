@@ -14,3 +14,6 @@ Simple renders of the case from CAD:
 Modern versions of the Beta logo, using the low res logo in the Beta character ROM as inspiration.  No Beta logo design is know to exist:
 	* Beta-Logo-v1
 	* Beta-Logo-v2
+	
+Original Dragon Data concept sketch of the Beta:
+	* Beta-art-cleaned-HQ.jpg

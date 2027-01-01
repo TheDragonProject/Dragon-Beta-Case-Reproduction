@@ -14,3 +14,5 @@ Repro eject button.  Like the original, it takes a spring in the rear, that push
 	
 Reference image of the Sony OA floppy facia from an original Alpha prototype:
 	* Original_Alpha_Sony_Facia.JPG
+
+Ref: 01/01/2027
