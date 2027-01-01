@@ -10,6 +10,8 @@ The case is designed to fit the reproduction Beta board by John Whitworth:
 
 - Case
 
+- Floppy Facia
+
 - Parts
 
 - Images
